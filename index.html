@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Jogo de quebra-cabeça desenvolvido com HTML, CSS e JavaScript usando Drag and Drop.">
+
+    <title>🧩 Quebra-Cabeça Drag & Drop</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- CABEÇALHO -->
+        <header>
+
+            <h1>🧩 Quebra-Cabeça</h1>
+
+            <p>
+                Arraste as peças para montar a imagem!
+            </p>
+
+        </header>
+
+
+        <!-- INFORMAÇÕES DO JOGO -->
+        <section class="info">
+
+            <div class="info-box">
+
+                <span>⏱️ Tempo</span>
+
+                <strong id="timer">
+                    00:00
+                </strong>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span>⭐ Pontos</span>
+
+                <strong id="score">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="info-box">
+
+                <span>🧩 Peças</span>
+
+                <strong id="pieces">
+                    0/9
+                </strong>
+
+            </div>
+
+        </section>
+
+
+        <!-- ÁREA PRINCIPAL DO JOGO -->
+        <main>
+
+
+            <!-- ÁREA DAS PEÇAS -->
+            <section class="game-section">
+
+                <h2>
+                    Peças
+                </h2>
+
+                <div
+                    id="pieces-container"
+                    class="pieces-container">
+
+                    <!--
+                        As peças serão
+                        criadas pelo JavaScript
+                    -->
+
+                </div>
+
+            </section>
+
+
+            <!-- TABULEIRO -->
+            <section class="game-section">
+
+                <h2>
+                    Monte a imagem
+                </h2>
+
+                <div
+                    id="board"
+                    class="board">
+
+                    <!--
+                        Os espaços do
+                        quebra-cabeça serão
+                        criados pelo JavaScript
+                    -->
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- BOTÃO DE REINICIAR -->
+        <button
+            id="restart"
+            type="button">
+
+            🔄 Novo jogo
+
+        </button>
+
+
+        <!-- MENSAGEM DE VITÓRIA -->
+        <div
+            id="message"
+            class="message"
+            aria-live="polite">
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
